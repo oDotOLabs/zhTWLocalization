@@ -1,0 +1,11 @@
+{
+  "name": "zhtw-locres-converter",
+  "private": true,
+  "description": "將 Unreal Engine 內建的 zh-Hans 編輯器語系檔轉成正體中文 (zh-Hant) locres",
+  "scripts": {
+    "convert": "node convert-locres.js"
+  },
+  "dependencies": {
+    "opencc-js": "1.4.2"
+  }
+}
