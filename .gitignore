@@ -1,20 +1,9 @@
 # Unreal 編譯產物
 Binaries/
 Intermediate/
-Saved/
-DerivedDataCache/
 
 # 語系檔由各引擎版本內建 zh-Hans 轉換產生, 不進版控, 用 Tools 重新產生
 Content/
 
-# IDE
-.vs/
-*.sln
-*.slnx
-
 # 轉換工具相依套件
 Tools/node_modules/
-
-# 系統雜項
-.DS_Store
-Thumbs.db
